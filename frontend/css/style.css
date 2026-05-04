@@ -1,0 +1,390 @@
+/* Variables de Color (Inspirado en el diseño solicitado) */
+:root {
+    --purple: #8b3e75;
+    --purple-dark: #6a2a57;
+    --yellow: #f6c324;
+    --yellow-hover: #e0b01c;
+    --white: #ffffff;
+    --text-dark: #2c3e50;
+    --gray-bg: #f5f6fa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    color: var(--text-dark);
+    background-color: var(--white);
+    overflow-x: hidden;
+}
+
+/* Tipografía de títulos */
+h1, h2, h3 {
+    font-family: 'Baloo 2', cursive;
+    line-height: 1.2;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Botones */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--yellow);
+    color: var(--purple-dark);
+}
+
+.btn-primary:hover {
+    background-color: var(--yellow-hover);
+    transform: translateY(-2px);
+}
+
+.btn-outline-white {
+    background-color: transparent;
+    color: var(--white);
+    border: 2px solid var(--white);
+}
+
+.btn-outline-white:hover {
+    background-color: var(--white);
+    color: var(--purple);
+}
+
+.btn-outline-dark {
+    background-color: transparent;
+    color: var(--purple);
+    border: 2px solid var(--purple);
+}
+
+.btn-outline-dark:hover {
+    background-color: var(--purple);
+    color: var(--white);
+}
+
+.btn-danger {
+    background-color: transparent;
+    color: #e74c3c;
+    border: 2px solid #e74c3c;
+}
+.btn-danger:hover {
+    background-color: #e74c3c;
+    color: white;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: var(--purple);
+    color: var(--white);
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    background-color: var(--yellow);
+    color: var(--purple-dark);
+    padding: 15px 30px;
+    border-radius: 0 0 20px 20px;
+    position: absolute;
+    top: 0;
+    left: 40px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.logo h2 {
+    font-size: 22px;
+    letter-spacing: 1px;
+    line-height: 1;
+}
+
+.header-actions {
+    margin-left: auto;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+/* Hero Section */
+.hero {
+    background-color: var(--purple);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    padding: 120px 40px 150px;
+    position: relative;
+}
+
+.hero-content {
+    flex: 1;
+    z-index: 2;
+    padding-right: 40px;
+    margin-left: 40px;
+}
+
+.hero-content h1 {
+    font-size: 64px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    max-width: 500px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+}
+
+.hero-image {
+    flex: 1;
+    z-index: 2;
+    /* Forma orgánica simulando la del diseño */
+    border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+    overflow: hidden;
+    height: 450px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    margin-right: 40px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-shape {
+    position: absolute;
+    bottom: -50px;
+    left: 0;
+    width: 100%;
+    height: 150px;
+    background-color: var(--white);
+    border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+    z-index: 1;
+}
+
+/* Admin Panel */
+.admin-panel {
+    background-color: var(--gray-bg);
+    padding: 60px 0;
+}
+
+.admin-title {
+    text-align: center;
+    color: var(--purple);
+    margin-bottom: 30px;
+}
+
+.admin-form {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.admin-form h3 {
+    margin-bottom: 20px;
+    color: var(--text-dark);
+}
+
+.form-group {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.form-group input, .form-group select {
+    flex: 1;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: inherit;
+    outline: none;
+}
+.form-group input:focus, .form-group select:focus {
+    border-color: var(--purple);
+}
+
+/* Highlights (Grid de Animales) */
+.highlights {
+    padding: 80px 0;
+    background-color: var(--white);
+}
+
+.section-title {
+    font-size: 48px;
+    color: var(--purple-dark);
+    margin-bottom: 50px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: var(--gray-bg);
+    border-radius: 20px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+}
+
+.card-img {
+    height: 220px;
+    overflow: hidden;
+}
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-content {
+    padding: 30px;
+}
+
+.card-content h3 {
+    font-size: 28px;
+    color: var(--purple-dark);
+    margin-bottom: 10px;
+}
+
+.card-content p {
+    margin-bottom: 8px;
+    font-size: 16px;
+    color: #555;
+}
+
+.card-actions {
+    margin-top: 25px;
+    display: flex;
+    gap: 10px;
+}
+
+/* Join the Herd */
+.join-herd {
+    background: linear-gradient(rgba(106, 42, 87, 0.8), rgba(139, 62, 117, 0.8)), url('https://images.unsplash.com/photo-1547720074-abfe86751be3?w=1600') center/cover;
+    color: var(--white);
+    padding: 120px 20px;
+    text-align: center;
+}
+
+.join-content {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.join-content h2 {
+    font-size: 56px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.join-content p {
+    font-size: 20px;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.6);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 16px;
+    width: 400px;
+    position: relative;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px; right: 20px;
+    font-size: 28px;
+    cursor: pointer;
+    color: #999;
+}
+
+.close-btn:hover {
+    color: var(--purple);
+}
+
+.modal-content h2 {
+    color: var(--purple);
+    margin-bottom: 25px;
+    text-align: center;
+    font-size: 32px;
+}
+
+.modal-content form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.modal-content input {
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.modal-content p {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 15px;
+}
+
+.modal-content a {
+    color: var(--purple);
+    text-decoration: none;
+    font-weight: bold;
+}

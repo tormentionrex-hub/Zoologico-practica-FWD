@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoológico Safari - Inicio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;800&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <h2>ZOOLÓGICO<br>SAFARI</h2>
+        </div>
+        <div class="header-actions" id="auth-actions">
+           
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>BIENVENIDO AL<br>ZOOLÓGICO SAFARI</h1>
+            <p>Hogar de la conservación de vida silvestre y más de 2,500 animales increíbles.</p>
+            <div class="hero-buttons">
+                <a href="#animales" class="btn btn-primary">Ver animales ></a>
+                <a href="#unete" class="btn btn-outline-white">Planifica tu visita</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1551415923-a2298c7479db?w=800" alt="Pingüino">
+        </div>
+        <div class="hero-shape"></div>
+    </section>
+
+    <section id="admin-panel" class="admin-panel" style="display: none;">
+        <div class="container">
+            <h2 class="admin-title">PANEL DE ADMINISTRACIÓN</h2>
+            <form id="form-animal" class="admin-form">
+                <h3>Agregar Nuevo Animal</h3>
+                <div class="form-group">
+                    <input type="number" id="animal-id" placeholder="ID único (ej. 105)" required>
+                    <input type="text" id="animal-nombre" placeholder="Nombre (ej. Dumbo)" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="animal-especie" placeholder="Especie (ej. Elefante)" required>
+                    <select id="animal-clase" required>
+                        <option value="">Selecciona la clase</option>
+                        <option value="Mamífero">Mamífero</option>
+                        <option value="Ave">Ave</option>
+                        <option value="Reptil">Reptil</option>
+                    </select>
+                </div>
+                <div class="form-group" id="animal-extra-group">
+                </div>
+                <button type="submit" class="btn btn-primary">Guardar Animal</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="highlights" id="animales">
+        <div class="container">
+            <h2 class="section-title">NUESTROS ANIMALES DESTACADOS</h2>
+            <div class="grid" id="animales-grid">
+            </div>
+        </div>
+    </section>
+
+    <section class="join-herd" id="unete">
+        <div class="join-content">
+            <h2>¡ÚNETE A LA MANADA!</h2>
+            <p>Ayuda a los animales que amas convirtiéndote en miembro y disfruta de días salvajes en el zoológico. Tu apoyo ayudará a proteger la naturaleza que amas hoy, mañana y para las generaciones venideras.</p>
+            <button class="btn btn-primary">Hazte miembro ></button>
+        </div>
+    </section>
+
+    <div id="auth-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-modal">&times;</span>
+            <h2 id="modal-title">Iniciar Sesión</h2>
+            <form id="auth-form">
+                <input type="text" id="username" placeholder="Usuario" required>
+                <input type="password" id="password" placeholder="Contraseña" required>
+                <button type="submit" class="btn btn-primary" id="auth-submit">Entrar</button>
+            </form>
+            <p id="auth-toggle-text">¿No tienes cuenta? <a href="#" id="toggle-auth">Regístrate</a></p>
+        </div>
+    </div>
+
+    <script type="module" src="./js/app.js"></script>
+</body>
+</html>
